@@ -1,16 +1,15 @@
-<h1 align="center">Hi 👋, I'm Ronit Chawla</h1>
-<h3 align="center">A passionate developer from India | CTF player | Currently exploring the world of web3 and Cyber Security</h3>
-<h4 align="center">Fueled by coffee and curiosity, I navigate the tech world with my laptop and a busy mind.</h4>
+<h1 align="center">Hey, I'm Ronit 👋</h1>
+<h3 align="center">Developer @ Calimero Network | Ex-CTF Player | Exploring Web3 & Cybersecurity</h3>
 
-<p align="left"> <a href="https://twitter.com/be4st1208" target="blank"><img src="https://img.shields.io/twitter/follow/be4st1208?logo=twitter&style=for-the-badge" alt="be4st1208" /></a> </p>
+<p align="center">Fueled by coffee & curiosity ☕ — building, breaking, and learning along the way.</p>
 
-- 📫 How to reach me **rtbchawla12@gmail.com**
+<p align="center">
+  <a href="https://twitter.com/be4st1208" target="_blank">
+    <img src="https://img.shields.io/badge/Twitter-%40be4st1208-1DA1F2?style=flat&logo=twitter&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/ronit-chawla-241aab27b" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Ronit%20Chawla-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
-- 📄 Know about my experiences [ Currently developer @IMGIITRoorkee , CTF Player @InfoSecIITR ]
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/be4st1208" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="be4st1208" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/ronit-chawla-241aab27b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ronit-chawla-241aab27b" height="30" width="40" /></a>
-
-
+<p align="center">📫 rtbchawla12@gmail.com</p>
