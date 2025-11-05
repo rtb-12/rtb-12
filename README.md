@@ -1,5 +1,5 @@
 <h1 align="center">Hey, I'm Ronit 👋</h1>
-<h3 align="center">Developer @ Calimero Network | Ex-CTF Player | Exploring Web3 & Cybersecurity</h3>
+<h3 align="center">Developer @ Calimero Network | Maintainer @IMG | Ex-CTF Player @InfosecIITR | Exploring Web3 & Cybersecurity</h3>
 
 <p align="center">Fueled by coffee & curiosity ☕ — building, breaking, and learning along the way.</p>
 
