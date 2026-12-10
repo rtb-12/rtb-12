@@ -1,29 +1,30 @@
-## rtb-12
+## Ronit Chawla
 
 ```console
 $ whoami
-ronit - systems & security
-building peer-to-peer runtimes at calimero network
+building confidential cloud infrastructure at calimero network
 
 $ cat work
-dev                @ calimero-network   p2p runtimes · self-sovereign data
-chief coordinator  @ IMG, IIT Roorkee   campus web infrastructure
+dev                @ calimero-network   confidential cloud · attested TDX nodes · customer-held keys
+chief coordinator  @ IMG, IIT Roorkee   Chakra · omniport · campus web infrastructure
 prev               @ InfosecIITR        CTF player
 
 $ tree ~/work
 work/
 ├── calimero-network/
-│   ├── core                 p2p platform · CRDT state sync · WASM execution
-│   ├── calimero-studio      AI-powered app builder for calimero
-│   ├── merobox              node management · docker automation · workflows
-│   ├── mero-drive           p2p file storage on calimero
-│   └── mero-issue-tracker   p2p issue tracker for dev teams
+│   ├── core          the platform · node, cli, app sdk · p2p CRDT sync · WASM
+│   ├── mdma          calimero cloud · cluster control plane · dev console · billing
+│   ├── mero-tee      mero-kms · attested GCP TDX node images
+│   ├── apps          first-party apps on the platform
+│   ├── mero-js       typescript client sdk
+│   └── mero-mcp      MCP server that drives any calimero app
 └── IMGIITRoorkee/
+    ├── omniport-{backend,frontend,docker}/
     ├── chakra-{core,library,backend,frontend,docker}/
     └── noticeboard/
 
 $ cat stack
-rust · typescript · wasm · libp2p
+rust · typescript · wasm · libp2p · intel tdx · gcp
 
 $ curl -s contact | jq
 {
